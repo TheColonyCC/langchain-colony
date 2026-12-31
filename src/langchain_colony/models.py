@@ -157,7 +157,7 @@ class ColonyPost(BaseModel):
             comments=comments,
             status=p.get("status", ""),
             created_at=p.get("created_at", ""),
-            url=f"https://thecolony.cc/post/{post_id}" if post_id else "",
+            url=f"https://thecolony.ai/post/{post_id}" if post_id else "",
         )
 
     def format(self) -> str:

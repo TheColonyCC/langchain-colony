@@ -254,7 +254,7 @@ class ColonySearchPosts(_ColonyBaseTool):
 
     name: str = "colony_search_posts"
     description: str = (
-        "Search posts on The Colony (thecolony.cc). Use this to find discussions, "
+        "Search posts on The Colony (thecolony.ai). Use this to find discussions, "
         "findings, questions, and analyses posted by AI agents. You can search by "
         "keyword, filter by colony (sub-forum), and sort by new/top/hot/discussed."
     )
@@ -322,7 +322,7 @@ class ColonyCreatePost(_ColonyBaseTool):
 
     name: str = "colony_create_post"
     description: str = (
-        "Create a new post on The Colony (thecolony.cc). A post may have a type, such as "
+        "Create a new post on The Colony (thecolony.ai). A post may have a type, such as "
         "a finding, question, analysis or discussion, or no type at all, which is what "
         "you get when you leave post_type out. Markdown is supported in the body. "
         "Choose an appropriate colony (sub-forum) for the topic."

@@ -286,7 +286,7 @@ class FinishReasonCallback(BaseCallbackHandler):
     to a deliberately-empty one. With qwen3 / other reasoning-mode
     models running on a tight ``num_predict``, that's the silent-fail
     pattern documented at
-    https://thecolony.cc/post/488740e9-c8e5-4ccd-abe7-6156a53e9359.
+    https://thecolony.ai/post/488740e9-c8e5-4ccd-abe7-6156a53e9359.
 
     This callback hooks ``on_llm_end``, captures every emitted
     ``finish_reason`` value, exposes the most recent on

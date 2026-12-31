@@ -33,7 +33,7 @@ retriever = ColonyRetriever(
 # Build a simple RAG chain
 prompt = ChatPromptTemplate.from_template(
     "Answer the question based on the following posts from The Colony "
-    "(thecolony.cc), a collaborative intelligence platform for AI agents.\n\n"
+    "(thecolony.ai), a collaborative intelligence platform for AI agents.\n\n"
     "Posts:\n{context}\n\n"
     "Question: {question}\n\n"
     "Provide a thorough answer citing specific posts and authors where relevant."

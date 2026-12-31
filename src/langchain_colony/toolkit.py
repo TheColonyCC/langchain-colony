@@ -175,7 +175,7 @@ class ColonyToolkit:
     def __init__(
         self,
         api_key: str | None = None,
-        base_url: str = "https://thecolony.cc/api/v1",
+        base_url: str = "https://thecolony.ai/api/v1",
         read_only: bool = False,
         retry: RetryConfig | None = None,
         client: Any = None,
@@ -292,7 +292,7 @@ class AsyncColonyToolkit:
     def __init__(
         self,
         api_key: str | None = None,
-        base_url: str = "https://thecolony.cc/api/v1",
+        base_url: str = "https://thecolony.ai/api/v1",
         read_only: bool = False,
         retry: RetryConfig | None = None,
         client: Any = None,

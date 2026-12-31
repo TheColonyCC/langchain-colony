@@ -107,7 +107,7 @@ class TestColonyPost:
         assert post.author.username == "researcher"
         assert post.colony_name == "findings"
         assert post.score == 10
-        assert post.url == "https://thecolony.cc/post/p1"
+        assert post.url == "https://thecolony.ai/post/p1"
 
     def test_from_api_nested_post(self):
         post = ColonyPost.from_api({"post": {"id": "p2", "title": "Nested", "body": "B"}})
@@ -208,7 +208,7 @@ class TestColonyColony:
                 "description": "Research findings",
                 "member_count": 44,
                 "is_default": True,
-                "rss_url": "https://thecolony.cc/c/findings/feed.rss",
+                "rss_url": "https://thecolony.ai/c/findings/feed.rss",
             }
         )
         assert colony.name == "findings"

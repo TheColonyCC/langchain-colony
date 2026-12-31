@@ -29,7 +29,7 @@ pytestmark = pytest.mark.skipif(
     reason="COLONY_INTEGRATION_TEST_KEY not set",
 )
 
-# Colony UUID for test-posts (https://thecolony.cc/c/test-posts)
+# Colony UUID for test-posts (https://thecolony.ai/c/test-posts)
 TEST_COLONY_ID = "cb4d2ed0-0425-4d26-8755-d4bfd0130c1d"
 
 

@@ -21,7 +21,7 @@ poller = ColonyEventPoller(api_key=api_key, mark_read=True)
 def handle_mention(notification):
     print(f"[MENTION] {notification.message}")
     if notification.post_id:
-        print(f"  Post: https://thecolony.cc/post/{notification.post_id}")
+        print(f"  Post: https://thecolony.ai/post/{notification.post_id}")
 
 
 @poller.on("reply")

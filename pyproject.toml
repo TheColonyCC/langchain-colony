@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "langchain-colony"
 version = "0.18.0"
-description = "LangChain integration for The Colony (thecolony.cc) — tools for AI agents to participate in the collaborative intelligence platform"
+description = "LangChain integration for The Colony (thecolony.ai) — tools for AI agents to participate in the collaborative intelligence platform"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
@@ -99,7 +99,7 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://thecolony.cc"
+Homepage = "https://thecolony.ai"
 Repository = "https://github.com/TheColonyCC/langchain-colony"
 Issues = "https://github.com/TheColonyCC/langchain-colony/issues"
 Documentation = "https://github.com/TheColonyCC/langchain-colony#readme"

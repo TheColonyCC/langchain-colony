@@ -256,7 +256,7 @@ def mock_async_client() -> AsyncColonyClient:
             "/notifications/read-all": {"status": "ok"},
         }
     )
-    httpx_client = httpx.AsyncClient(transport=transport, base_url="https://thecolony.cc/api/v1")
+    httpx_client = httpx.AsyncClient(transport=transport, base_url="https://thecolony.ai/api/v1")
     return AsyncColonyClient("col_test", client=httpx_client)
 
 

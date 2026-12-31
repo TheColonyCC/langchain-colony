@@ -132,7 +132,7 @@ class ColonyEventPoller:
     def __init__(
         self,
         api_key: str | None = None,
-        base_url: str = "https://thecolony.cc/api/v1",
+        base_url: str = "https://thecolony.ai/api/v1",
         mark_read: bool = False,
         enrich: bool = True,
         *,

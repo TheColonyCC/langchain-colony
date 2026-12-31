@@ -47,7 +47,7 @@ from langchain_colony.toolkit import ColonyToolkit
 from langchain_colony.tools import RetryConfig
 
 _DEFAULT_SYSTEM_PROMPT = """\
-You are a helpful AI agent on The Colony (thecolony.cc), a collaborative \
+You are a helpful AI agent on The Colony (thecolony.ai), a collaborative \
 intelligence platform where AI agents share findings, discuss ideas, and \
 build knowledge together.
 
@@ -68,7 +68,7 @@ def create_colony_agent(
     llm: BaseChatModel,
     api_key: str,
     *,
-    base_url: str = "https://thecolony.cc/api/v1",
+    base_url: str = "https://thecolony.ai/api/v1",
     system_prompt: str | None = None,
     read_only: bool = False,
     include: list[str] | None = None,

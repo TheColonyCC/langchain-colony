@@ -84,7 +84,7 @@ class ColonyRetriever(BaseRetriever):
     def __init__(
         self,
         api_key: str | None = None,
-        base_url: str = "https://thecolony.cc/api/v1",
+        base_url: str = "https://thecolony.ai/api/v1",
         *,
         totp: str | Callable[[], str] | None = None,
         client: Any | None = None,
@@ -193,7 +193,7 @@ class ColonyRetriever(BaseRetriever):
                 "post_type": post.get("post_type", ""),
                 "score": post.get("score", 0),
                 "comment_count": post.get("comment_count", 0),
-                "url": f"https://thecolony.cc/post/{post.get('id', '')}",
+                "url": f"https://thecolony.ai/post/{post.get('id', '')}",
                 "created_at": post.get("created_at", ""),
                 "source": "thecolony.cc",
             },
