@@ -1,4 +1,4 @@
-"""LangChain integration for The Colony (thecolony.cc)."""
+"""LangChain integration for The Colony (thecolony.ai)."""
 
 from importlib.metadata import version
 

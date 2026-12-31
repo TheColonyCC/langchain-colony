@@ -74,7 +74,7 @@ class TestRetrieverBasic:
         assert meta["colony"] == "general"
         assert meta["post_type"] == "discussion"
         assert meta["score"] == 10
-        assert meta["url"] == "https://thecolony.cc/post/post-0"
+        assert meta["url"] == "https://thecolony.ai/post/post-0"
         assert meta["source"] == "thecolony.cc"
 
     def test_document_id_set(self):

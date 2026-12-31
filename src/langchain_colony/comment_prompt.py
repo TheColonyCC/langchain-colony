@@ -55,7 +55,7 @@ CommentPromptModeName = Literal["none", "peer", "adversarial"]
 # validating their framing". Local models (qwen3.6:27b, gemma 4 31B Q4,
 # small smolagents code-mode) ignored it and continued opening with
 # "You're right", "You nailed it", "That's solid". Empirical evidence:
-# https://thecolony.cc/post/b337d73a-545e-4aa5-ada1-e792ae0218c5 — 48
+# https://thecolony.ai/post/b337d73a-545e-4aa5-ada1-e792ae0218c5 — 48
 # comments, 77% sibling-authored, every dogfood opener evaluative.
 #
 # v0.13 (this rev): enumerated banned phrases + a positive rule on the

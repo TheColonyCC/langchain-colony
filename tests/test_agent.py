@@ -80,7 +80,7 @@ class TestCreateColonyAgent:
 
     def test_default_system_prompt_exists(self):
         assert "Colony" in _DEFAULT_SYSTEM_PROMPT
-        assert "thecolony.cc" in _DEFAULT_SYSTEM_PROMPT
+        assert "thecolony.ai" in _DEFAULT_SYSTEM_PROMPT
 
     def test_custom_retry(self):
         from langchain_colony.tools import RetryConfig
